@@ -1,0 +1,14 @@
+Change Component Footprint: Designator=R13 Old Footprint=RESC1005X40X25ML10T10 New Footprint=FP-AC0603-IPC_C
+Change Component Comment : Designator=R13 Old Comment=Resistor 15k +/-1% 0402 63 mW New Comment=AC0603FR-0715KL
+Change Managed Component Library Link : Designator=R13 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=FB37557E-B02D-4FDE-99CE-4BDA294F3C25 New ItemGUID=78eeab02-c5d3-4c19-aa2c-4387d25e044a Old RevisionGUID=83BC98E8-B72A-42A4-8F22-BEC36DC901F1 New RevisionGUID=c3f4c186-3b66-48f5-a422-15261bfb8817
+Change component parameters: Designator = "R13" ("R13"); Footprint = "RESC1005X40X25ML10T10"; UniqueID = "\BKUVUXPS" ("\BKUVUXPS")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "15k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "75V"; VariantName = "[No Variations]"

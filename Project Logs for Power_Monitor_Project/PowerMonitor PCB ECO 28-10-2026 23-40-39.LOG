@@ -1,0 +1,66 @@
+Removed Pin From Net: NetName=GND Pin=C18-2
+Removed Pin From Net: NetName=GND Pin=D5-2
+Removed Pin From Net: NetName=+5V Pin=L1-2
+Removed Pin From Net: NetName=GND Pin=R31-1
+Removed Pin From Net: NetName=GND Pin=U4-3
+Removed Pin From Net: NetName=GND Pin=U4-6
+Change Component Footprint: Designator=C18 Old Footprint=25PK100MEFC5X11-Footprint-1 New Footprint=FP-CL440-IPC_A
+Change Component Footprint: Designator=C17 Old Footprint=FP-OS-CON-SMT-F12-MFG New Footprint=FP-CL829-IPC_A
+Change Component Footprint: Designator=U4 Old Footprint=FP-TO263-5LD-PL-1-MFG New Footprint=FP-SOT-223-0046067_14-MFG
+Change Component Comment : Designator=C18 Old Comment=25PK100MEFC5X11 New Comment=35V 1uF X5R
+Change Component Comment : Designator=C17 Old Comment=330uF 16V 20% New Comment=16V 4.7uF 0402 X5R
+Change Component Comment : Designator=U4 Old Comment=LM2576-5.0WU-TR New Comment=LDL1117S50R 5V Reg
+Change Managed Component Library Link : Designator=C17 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=4cafc6bf-c20c-4838-ad64-15b43a6f611a New ItemGUID=1f8a2b27-4dd2-4839-ba3a-5f834771d061 Old RevisionGUID=336d1bce-0d68-4321-99aa-972c7ea28058 New RevisionGUID=01d4ac88-198f-45f2-9f1f-1d97bf33d312
+Change Managed Component Library Link : Designator=C18 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=063c2d61-3269-4b22-86fe-b574b8fe990f New ItemGUID=fdaaad05-e99d-4b9f-993c-e2b74efcfb90 Old RevisionGUID=d7fb04ff-b1a8-491a-8cc5-961c4109354a New RevisionGUID=24d66ad7-a8e1-4430-8998-f01318e8e8f8
+Change Managed Component Library Link : Designator=U4 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=9dc4c541-31c8-4319-930a-a5780aa90b39 New ItemGUID=131e4801-da74-4d5e-8d69-ec2e6686e6b4 Old RevisionGUID=4ba4ff37-32e7-41e3-9410-f5368a363cf5 New RevisionGUID=5de35209-23bf-4f2f-8fbb-7054b9bf1b8c
+Change component parameters: Designator = "C17" ("C17"); Footprint = "FP-OS-CON-SMT-F12-MFG"; UniqueID = "\COKGTWUH" ("\COKGTWUH")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Number"; Value = "C318563"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "16V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U4" ("U4"); Footprint = "FP-TO263-5LD-PL-1-MFG"; UniqueID = "\WCVGNHOG" ("\WCVGNHOG")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "SOP"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dropout Voltage"; Value = "600mV"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Frequency"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Power Dissipation"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Supply Voltage"; Value = "18V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Supply Voltage"; Value = "2.6V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nominal Supply Current"; Value = "250µA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Current"; Value = "2A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Voltage"; Value = "5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "C18" ("C18"); Footprint = "25PK100MEFC5X11-Footprint-1"; UniqueID = "\UKPGQKQR" ("\UKPGQKQR")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Number"; Value = "C307413"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "1µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "35V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C18-1
+Added Pin To Net: NetName=GND Pin=U4-1
+Added Pin To Net: NetName=+5V Pin=U4-2
+Added Pin To Net: NetName=NetC18_2 Pin=C18-2
+Added Pin To Net: NetName=NetC18_2 Pin=C19-2
+Added Pin To Net: NetName=NetC18_2 Pin=IC1-1
+Added Pin To Net: NetName=NetC18_2 Pin=U4-3
+Added Net: Name=NetC18_2

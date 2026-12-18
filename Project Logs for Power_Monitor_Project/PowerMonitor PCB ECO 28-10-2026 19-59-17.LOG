@@ -1,0 +1,4 @@
+Change Component DesignItemId : Designator=J5 Old DesignItemId=CMP-002-00084-1 New DesignItemId=CMP-002-00084-2
+Change Component Footprint: Designator=J5 Old Footprint=FP-FTS-103-01-F-DV-TR-MFG New Footprint=FP-FTS-103-01-F-DV-TR-MFG
+Change Component Comment : Designator=J5 Old Comment=FTS-103-01-F-DV-TR New Comment=3 Pin Header FTS-103-01-F-DV-TR
+Change Managed Component Library Link : Designator=J5 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=95bfb056-3a50-4a57-bc0b-e0d1b25f2768 New ItemGUID=95bfb056-3a50-4a57-bc0b-e0d1b25f2768 Old RevisionGUID=185777f6-a014-4629-b340-b92b594a2966 New RevisionGUID=867074f9-a736-4afc-ad89-be192e75c461

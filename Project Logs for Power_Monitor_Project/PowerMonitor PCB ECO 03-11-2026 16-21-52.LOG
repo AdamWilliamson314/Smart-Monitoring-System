@@ -1,0 +1,12 @@
+Change Component DesignItemId : Designator=R28 Old DesignItemId=CMP-009-00194-1 New DesignItemId=CMP-009-00194-2
+Change Component DesignItemId : Designator=R29 Old DesignItemId=CMP-009-00194-1 New DesignItemId=CMP-009-00194-2
+Change Component DesignItemId : Designator=R32 Old DesignItemId=CMP-009-00194-1 New DesignItemId=CMP-009-00194-2
+Change Component DesignItemId : Designator=R33 Old DesignItemId=CMP-009-00194-1 New DesignItemId=CMP-009-00194-2
+Change Component Footprint: Designator=R28 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Component Footprint: Designator=R29 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Component Footprint: Designator=R32 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Component Footprint: Designator=R33 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Managed Component Library Link : Designator=R28 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5
+Change Managed Component Library Link : Designator=R29 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5
+Change Managed Component Library Link : Designator=R32 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5
+Change Managed Component Library Link : Designator=R33 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5

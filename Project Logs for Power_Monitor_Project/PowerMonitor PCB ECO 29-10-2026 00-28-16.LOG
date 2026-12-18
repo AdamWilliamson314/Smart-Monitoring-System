@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=CHIP_PU Pin=R15-2
+Removed Pin From Net: NetName=BTN_GPIO0 Pin=R18-2
+Added Pin To Net: NetName=CHIP_PU Pin=Q1-3
+Added Pin To Net: NetName=BTN_GPIO0 Pin=Q2-3

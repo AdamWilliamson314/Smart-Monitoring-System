@@ -1,0 +1,198 @@
+Change Comment: Unknown Component : R8
+Change Comment: Unknown Component : R19
+Change Comment: Unknown Component : R20
+Change Comment: Unknown Component : R26
+Change Comment: Unknown Component : R3
+Change Comment: Unknown Component : R4
+Change Comment: Unknown Component : C16
+Change Comment: Unknown Component : C11
+Change Comment: Unknown Component : R15
+Change Comment: Unknown Component : R9
+Change Comment: Unknown Component : R18
+Change Comment: Unknown Component : R6
+Change Comment: Unknown Component : R7
+Change Comment: Unknown Component : D3
+Change Comment: Unknown Component : D4
+Change Comment: Unknown Component : D6
+Change Comment: Unknown Component : D7
+Change Comment: Unknown Component : D8
+Change Comment: Unknown Component : D1
+Change Comment: Unknown Component : D2
+Change Managed Component Library Link: Component "C11" not found
+Change Managed Component Library Link: Component "C16" not found
+Change Managed Component Library Link: Component "D1" not found
+Change Managed Component Library Link: Component "D2" not found
+Change Managed Component Library Link: Component "D3" not found
+Change Managed Component Library Link: Component "D4" not found
+Change Managed Component Library Link: Component "D6" not found
+Change Managed Component Library Link: Component "D7" not found
+Change Managed Component Library Link: Component "D8" not found
+Change Managed Component Library Link: Component "J6" not found
+Change Managed Component Library Link: Component "R3" not found
+Change Managed Component Library Link: Component "R4" not found
+Change Managed Component Library Link: Component "R6" not found
+Change Managed Component Library Link: Component "R7" not found
+Change Managed Component Library Link: Component "R8" not found
+Change Managed Component Library Link: Component "R9" not found
+Change Managed Component Library Link: Component "R15" not found
+Change Managed Component Library Link: Component "R18" not found
+Change Managed Component Library Link: Component "R19" not found
+Change Managed Component Library Link: Component "R20" not found
+Change Managed Component Library Link: Component "R26" not found
+Change component parameters: Component "R8" not found
+Change component parameters: Component "R19" not found
+Change component parameters: Component "R20" not found
+Change component parameters: Component "R26" not found
+Change component parameters: Component "C16" not found
+Change component parameters: Component "R9" not found
+Change component parameters: Component "R18" not found
+Change component parameters: Component "R15" not found
+Change component parameters: Component "R6" not found
+Change component parameters: Component "R7" not found
+Change component parameters: Component "D3" not found
+Change component parameters: Component "D4" not found
+Change component parameters: Component "D6" not found
+Change component parameters: Component "D7" not found
+Change component parameters: Component "D8" not found
+Change component parameters: Component "J6" not found
+Change component parameters: Component "D1" not found
+Change component parameters: Component "C11" not found
+Change component parameters: Component "R3" not found
+Change component parameters: Component "R4" not found
+Change component parameters: Component "D2" not found
+Added Component: Designator=U1(ESP32-S3-MINI-1-N8-Footprint-1)
+Add component (AddParameter): Name = "Case/Package"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Clock Frequency"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "I/Os"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Interface"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Number"; Value = "C2913206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Supply Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Supply Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nominal Supply Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RAM Size"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C11-1
+Add Pin To Net: Unknown Pin: Pin C11-2
+Add Pin To Net: Unknown Pin: Pin C16-1
+Add Pin To Net: Unknown Pin: Pin C16-2
+Add Pin To Net: Unknown Pin: Pin D1-1
+Add Pin To Net: Unknown Pin: Pin D1-2
+Add Pin To Net: Unknown Pin: Pin D2-1
+Add Pin To Net: Unknown Pin: Pin D2-2
+Add Pin To Net: Unknown Pin: Pin D3-1
+Add Pin To Net: Unknown Pin: Pin D3-2
+Add Pin To Net: Unknown Pin: Pin D4-1
+Add Pin To Net: Unknown Pin: Pin D4-2
+Add Pin To Net: Unknown Pin: Pin D6-1
+Add Pin To Net: Unknown Pin: Pin D6-2
+Add Pin To Net: Unknown Pin: Pin D7-1
+Add Pin To Net: Unknown Pin: Pin D7-2
+Add Pin To Net: Unknown Pin: Pin D8-1
+Add Pin To Net: Unknown Pin: Pin D8-2
+Add Pin To Net: Unknown Pin: Pin D9-1
+Add Pin To Net: Unknown Pin: Pin D9-2
+Add Pin To Net: Unknown Pin: Pin J6-1
+Add Pin To Net: Unknown Pin: Pin J6-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Pin To Net: Unknown Pin: Pin R4-1
+Add Pin To Net: Unknown Pin: Pin R4-2
+Add Pin To Net: Unknown Pin: Pin R6-1
+Add Pin To Net: Unknown Pin: Pin R6-2
+Add Pin To Net: Unknown Pin: Pin R7-1
+Add Pin To Net: Unknown Pin: Pin R7-2
+Add Pin To Net: Unknown Pin: Pin R8-1
+Add Pin To Net: Unknown Pin: Pin R8-2
+Add Pin To Net: Unknown Pin: Pin R9-1
+Add Pin To Net: Unknown Pin: Pin R9-2
+Add Pin To Net: Unknown Pin: Pin R15-1
+Add Pin To Net: Unknown Pin: Pin R15-2
+Add Pin To Net: Unknown Pin: Pin R18-1
+Add Pin To Net: Unknown Pin: Pin R18-2
+Add Pin To Net: Unknown Pin: Pin R19-1
+Add Pin To Net: Unknown Pin: Pin R19-2
+Add Pin To Net: Unknown Pin: Pin R20-1
+Add Pin To Net: Unknown Pin: Pin R20-2
+Add Pin To Net: Unknown Pin: Pin R26-1
+Add Pin To Net: Unknown Pin: Pin R26-2
+Add Pin To Net: Unknown Pin: Pin R27-1
+Add Pin To Net: Unknown Pin: Pin R27-2
+Added Pin To Net: NetName=GND Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=+3V3 Pin=U1-3
+Added Pin To Net: NetName=NetR1_2 Pin=U1-4
+Added Pin To Net: NetName=GPIO1 Pin=U1-5
+Added Pin To Net: NetName=GPIO2 Pin=U1-6
+Added Pin To Net: NetName=GPIO3 Pin=U1-7
+Added Pin To Net: NetName=GPIO4 Pin=U1-8
+Added Pin To Net: NetName=GPIO5 Pin=U1-9
+Added Pin To Net: NetName=GPIO6 Pin=U1-10
+Added Pin To Net: NetName=GPIO7 Pin=U1-11
+Added Pin To Net: NetName=GPIO8 Pin=U1-12
+Added Pin To Net: NetName=GPIO9 Pin=U1-13
+Added Pin To Net: NetName=GPIO10 Pin=U1-14
+Added Pin To Net: NetName=GPIO11 Pin=U1-15
+Added Pin To Net: NetName=GPIO12 Pin=U1-16
+Added Pin To Net: NetName=GPIO13 Pin=U1-17
+Added Pin To Net: NetName=GPIO14 Pin=U1-18
+Added Pin To Net: NetName=GPIO15 Pin=U1-19
+Added Pin To Net: NetName=GPIO16 Pin=U1-20
+Added Pin To Net: NetName=GPIO17 Pin=U1-21
+Added Pin To Net: NetName=GPIO18 Pin=U1-22
+Added Pin To Net: NetName=ESP_USB_N Pin=U1-23
+Added Pin To Net: NetName=ESP_USB_P Pin=U1-24
+Added Pin To Net: NetName=GPIO21 Pin=U1-25
+Added Pin To Net: NetName=GPIO26 Pin=U1-26
+Added Pin To Net: NetName=GPIO47 Pin=U1-27
+Added Pin To Net: NetName=GPIO33 Pin=U1-28
+Added Pin To Net: NetName=GPIO34 Pin=U1-29
+Added Pin To Net: NetName=GPIO48 Pin=U1-30
+Added Pin To Net: NetName=GPIO35 Pin=U1-31
+Added Pin To Net: NetName=GPIO36 Pin=U1-32
+Added Pin To Net: NetName=GPIO37 Pin=U1-33
+Added Pin To Net: NetName=GPIO38 Pin=U1-34
+Added Pin To Net: NetName=GPIO39 Pin=U1-35
+Added Pin To Net: NetName=GPIO40 Pin=U1-36
+Added Pin To Net: NetName=GPIO41 Pin=U1-37
+Added Pin To Net: NetName=GPIO42 Pin=U1-38
+Added Pin To Net: NetName=U0TXD Pin=U1-39
+Added Pin To Net: NetName=U0RXD Pin=U1-40
+Added Pin To Net: NetName=GPIO45 Pin=U1-41
+Added Pin To Net: NetName=GND Pin=U1-42
+Added Pin To Net: NetName=GND Pin=U1-43
+Added Pin To Net: NetName=GPIO46 Pin=U1-44
+Added Pin To Net: NetName=CHIP_PU Pin=U1-45
+Added Pin To Net: NetName=GND Pin=U1-46
+Added Pin To Net: NetName=GND Pin=U1-47
+Added Pin To Net: NetName=GND Pin=U1-48
+Added Pin To Net: NetName=GND Pin=U1-49
+Added Pin To Net: NetName=GND Pin=U1-50
+Added Pin To Net: NetName=GND Pin=U1-51
+Added Pin To Net: NetName=GND Pin=U1-52
+Added Pin To Net: NetName=GND Pin=U1-53
+Added Pin To Net: NetName=GND Pin=U1-54
+Added Pin To Net: NetName=GND Pin=U1-55
+Added Pin To Net: NetName=GND Pin=U1-56
+Added Pin To Net: NetName=GND Pin=U1-57
+Added Pin To Net: NetName=GND Pin=U1-58
+Added Pin To Net: NetName=GND Pin=U1-59
+Added Pin To Net: NetName=GND Pin=U1-60
+Added Pin To Net: NetName=GND Pin=U1-61
+Added Pin To Net: NetName=GND Pin=U1-62
+Added Pin To Net: NetName=GND Pin=U1-63
+Added Pin To Net: NetName=GND Pin=U1-64
+Added Pin To Net: NetName=GND Pin=U1-65
+Added Pin To Net: NetName=GND Pin=U1-66
+Added Pin To Net: NetName=GND Pin=U1-67
+Added Pin To Net: NetName=GND Pin=U1-68
+Added Pin To Net: NetName=GND Pin=U1-69
+Added Pin To Net: NetName=GND Pin=U1-70
+Added Pin To Net: NetName=GND Pin=U1-71
+Added Pin To Net: NetName=GND Pin=U1-72
+Added Pin To Net: NetName=GND Pin=U1-73

@@ -1,0 +1,134 @@
+Removed Pin From Net: NetName=NetC15_2 Pin=C14-2
+Removed Pin From Net: NetName=NetC13_2 Pin=C15-2
+Removed Pin From Net: NetName=+3V3 Pin=C22-2
+Removed Pin From Net: NetName=+3V3 Pin=C23-2
+Removed Pin From Net: NetName=GND Pin=D4_1-1
+Removed Pin From Net: NetName=CON1_USB_N Pin=D4_1-2
+Removed Pin From Net: NetName=CON2_USB_P Pin=D8-1
+Removed Pin From Net: NetName=GND Pin=D8-2
+Removed Pin From Net: NetName=GPIO2 Pin=D9-1
+Removed Pin From Net: NetName=NetD1_2 Pin=D9-2
+Removed Pin From Net: NetName=+3V3 Pin=J6-1
+Removed Pin From Net: NetName=NetR23_1 Pin=R9_1-1
+Removed Pin From Net: NetName=GND Pin=R9_1-2
+Removed Pin From Net: NetName=GND Pin=R11_1-1
+Removed Pin From Net: NetName=NetJ3_B5 Pin=R11_1-2
+Removed Pin From Net: NetName=GND Pin=R15-1
+Removed Pin From Net: NetName=NetJ4_A5 Pin=R15-2
+Removed Pin From Net: NetName=RTS_FTDI Pin=R18-1
+Removed Pin From Net: NetName=+3V3 Pin=R19-1
+Removed Pin From Net: NetName=+5V Pin=R20-1
+Removed Pin From Net: NetName=NetR24_1 Pin=R30-1
+Removed Pin From Net: NetName=GND Pin=R30-2
+Removed Pin From Net: NetName=NetD1_2 Pin=R34-1
+Removed Pin From Net: NetName=+3V3 Pin=R34-2
+Removed Pin From Net: NetName=+3V3 Pin=U5-3
+Change Component Footprint: Designator=R29 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Component Footprint: Designator=R32 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Component Footprint: Designator=R34 Old Footprint=FP-AC0402-IPC_A New Footprint=FP-AC0402-IPC_A
+Change Component Footprint: Designator=Q1 Old Footprint=FP-SS8050-G-IPC_A New Footprint=FP-SS8050-G-IPC_A
+Change Component Footprint: Designator=Q2 Old Footprint=FP-SS8050-G-IPC_A New Footprint=FP-SS8050-G-IPC_A
+Change Managed Component Library Link : Designator=Q1 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=31981417-8817-49fa-b72b-8ca5984b081b New ItemGUID=31981417-8817-49fa-b72b-8ca5984b081b Old RevisionGUID=1193deeb-ed77-4582-a209-59090ee90157 New RevisionGUID=44dda090-2702-4406-bbda-c73347ac3161
+Change Managed Component Library Link : Designator=Q2 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=31981417-8817-49fa-b72b-8ca5984b081b New ItemGUID=31981417-8817-49fa-b72b-8ca5984b081b Old RevisionGUID=1193deeb-ed77-4582-a209-59090ee90157 New RevisionGUID=44dda090-2702-4406-bbda-c73347ac3161
+Change Managed Component Library Link : Designator=R29 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5
+Change Managed Component Library Link : Designator=R32 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5
+Change Managed Component Library Link : Designator=R34 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa New RevisionGUID=260a5ced-60c2-4e13-94e4-405a360d34a5
+Added Component: Designator=D3(TVS AQ3045-01ETG-Footprint-1)
+Add component (AddParameter): Name = "Case/Package"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Forward Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Number"; Value = "C3710326"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "150°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Surge Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Peak Inverse Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R17(FP-AC0402-IPC_A)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Number"; Value = "C144807"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Parameter 1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=R23(FP-AC0402-IPC_A)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Number"; Value = "C144807"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Parameter 1"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=R28(FP-AC0402-IPC_A)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Number"; Value = "C144745"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5.1k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=R33(FP-AC0402-IPC_A)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Number"; Value = "C144745"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "5.1k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=NetC13_2 Pin=C14-2
+Added Pin To Net: NetName=NetC15_2 Pin=C15-2
+Added Pin To Net: NetName=+3V3_Reg Pin=C22-2
+Added Pin To Net: NetName=+3V3_Reg Pin=C23-2
+Added Pin To Net: NetName=GPIO2 Pin=D1-1
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=GND Pin=D3-1
+Added Pin To Net: NetName=CON1_USB_N Pin=D3-2
+Added Pin To Net: NetName=GND Pin=D8-1
+Added Pin To Net: NetName=CON2_USB_P Pin=D8-2
+Added Pin To Net: NetName=GND Pin=D9-1
+Added Pin To Net: NetName=NetD9_2 Pin=D9-2
+Added Pin To Net: NetName=+3V3_Reg Pin=J6-1
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ2_1 Pin=Q2-1
+Added Pin To Net: NetName=BTN_GPIO0 Pin=Q2-3
+Added Pin To Net: NetName=+3V3 Pin=R5-1
+Added Pin To Net: NetName=NetD1_2 Pin=R5-2
+Added Pin To Net: NetName=+3V3 Pin=R14-2
+Added Pin To Net: NetName=NetQ1_1 Pin=R16-2
+Added Pin To Net: NetName=RTS_FTDI Pin=R17-1
+Added Pin To Net: NetName=NetQ2_1 Pin=R17-2
+Added Pin To Net: NetName=+5V Pin=R19-1
+Added Pin To Net: NetName=+3V3 Pin=R20-1
+Added Pin To Net: NetName=NetR23_1 Pin=R23-1
+Added Pin To Net: NetName=GND Pin=R23-2
+Added Pin To Net: NetName=GND Pin=R28-1
+Added Pin To Net: NetName=NetJ3_B5 Pin=R28-2
+Added Pin To Net: NetName=GND Pin=R30-1
+Added Pin To Net: NetName=NetR24_1 Pin=R30-2
+Added Pin To Net: NetName=GND Pin=R33-1
+Added Pin To Net: NetName=NetJ4_A5 Pin=R33-2
+Added Pin To Net: NetName=+3V3_Reg Pin=R34-1
+Added Pin To Net: NetName=NetD9_2 Pin=R34-2
+Added Pin To Net: NetName=+3V3_Reg Pin=U5-3

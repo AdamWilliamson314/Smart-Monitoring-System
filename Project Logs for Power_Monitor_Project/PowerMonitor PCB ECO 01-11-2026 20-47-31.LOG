@@ -1,0 +1,15 @@
+Change Component Footprint: Designator=R32 Old Footprint=RESC1005X40X25NL05T10 New Footprint=FP-AC0402-IPC_A
+Change Component Comment : Designator=R32 Old Comment=5k1 0402 50V 1% ! New Comment=5k1 0402 50V 1%
+Change Managed Component Library Link : Designator=R32 Old VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 New VaultGUID=498A0819-F2FC-4C90-A5BF-AEC0F5D91656 Old ItemGUID=d53606b8-452d-41ff-8549-3301d002846f New ItemGUID=47d735a9-23e3-4afa-a557-1d15434af98b Old RevisionGUID=7301103f-f182-49cd-b6b4-6fa508a37c85 New RevisionGUID=43eee8ff-b5d4-462e-b9a4-50d36349fffa
+Change component parameters: Designator = "R32" ("R32"); Footprint = "RESC1005X40X25NL05T10"; UniqueID = "\HGTLCOMM" ("\HGTLCOMM")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Number"; Value = "C144745"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "5.1k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"

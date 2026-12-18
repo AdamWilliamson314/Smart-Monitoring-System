@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=Transformer Output Terminal 1 Pin=J7-1
+Removed Pin From Net: NetName=Transformer Output Terminal 2 Pin=J7-2
+Added Pin To Net: NetName=Transformer Output Terminal 2 Pin=J7-1
+Added Pin To Net: NetName=Transformer Output Terminal 1 Pin=J7-2
